@@ -1,0 +1,17 @@
+{
+  "mode": "allowlist",
+  "work_hours": {
+    "start": "09:00",
+    "end": "18:00",
+    "days": [1, 2, 3, 4, 5]
+  },
+  "whitelist_domains": [
+    "google.com",
+    "*.google.com",
+    "*.unikl.edu.my",
+    "*.edu.my",
+    "*.googleapis.com"
+  ],
+  "trusted_macs": [],
+  "dns_required": false
+}

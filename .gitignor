@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.bak
+*.save
+*.sqlite
+*.db
+.env
+.env.*
+*.log
+.DS_Store
+

@@ -1,0 +1,9 @@
+{
+  "trusted_devices": {
+    "98:48:27:ce:df:d0": "Kali Laptop",
+    "00:0c:29:48:ca:96": "Kali Monitoring Server (eth0)",
+    "00:0c:29:48:ca:a0": "Kali Monitoring Server (eth1)",
+    "54:05:db:ea:c9:51": "laptop windows"
+
+  }
+}
